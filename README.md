@@ -396,3 +396,9 @@ Output: Markdown table, each row is one pairwise test combination. Cartesian pro
 | **Microsoft PICT** | AllPairs algorithm for pairwise testing — same mathematical foundation |
 | **Alibaba / ByteDance / Tencent QA** | 🔴🟡🟢 risk annotation, coverage targets, two-deliverable structure |
 
+---
+
+## Star History
+
+![Star History Chart](https://api.star-history.com/svg?repos=ll0v0ll/test-case-designer&type=Date)
+

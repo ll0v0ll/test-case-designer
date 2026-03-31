@@ -378,3 +378,9 @@ test-case-designer/
 | **Microsoft PICT** | AllPairs 算法实现 Pairwise 测试，与 PICT 工具同源 |
 | **阿里/字节/腾讯 QA 规范** | 测试风险评估（🔴🟡🟢）、覆盖率目标量化 |
 
+---
+
+## Star History
+
+![Star History Chart](https://api.star-history.com/svg?repos=ll0v0ll/test-case-designer&type=Date)
+
